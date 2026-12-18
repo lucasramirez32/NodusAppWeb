@@ -15,7 +15,7 @@ Posicionar a **Nodus** como la plataforma SaaS de referencia en Argentina para l
 
 ### I. Claridad Comercial y Honestidad Técnica
 - Toda promesa publicada en `web/` debe coincidir al 100% con lo que entrega el producto en producción.
-- El tarifario público se expresa en **USD** (Setup estándar **USD 450** con opción 50/50; abonos mensuales **USD 50 / USD 85 / USD 130** según cantidad de socios activos) con referencia estimada en **ARS al dólar oficial vendedor del día** y leyenda aclaratoria discreta.
+- El tarifario público se expresa en **USD** (Setup estándar **USD 530** con opción 50/50; abonos mensuales **USD 60 / USD 100 / USD 155** según escala y nivel de acompañamiento; valores finales con facturación oficial de Nexo S.A.S.) con referencia estimada en **ARS al dólar oficial vendedor del día** y leyenda aclaratoria discreta.
 - Toda modificación de precios o condiciones comerciales debe reflejarse de manera consistente en `web/index.html`, `docs/comercial/MODELO_COMERCIAL_SAAS.md` y `docs/comercial/PROPUESTA_Y_ACUERDO_CLIENTE.md`.
 
 ### II. Aislamiento de Marca y Propiedad Intelectual

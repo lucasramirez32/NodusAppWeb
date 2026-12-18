@@ -16,7 +16,7 @@ Antes de diseñar o implementar cambios, consultá obligatoriamente la **Constit
 3. **Política de Comunicaciones Seguras y Transparencia Comercial:**
    - La oferta pública de **Nodus** garantiza correo institucional automático y atajos en 1 clic hacia el WhatsApp Business de cada ONG (sin riesgo de bloqueos de línea), además de integración opcional con API oficial de WhatsApp Business si el cliente ya cuenta con ella.
    - **Nunca** prometer automatizaciones no oficiales por QR ni capacidades que comprometan la línea de un cliente.
-   - Dejar explícito el alcance de la implementación inicial estándar (**USD 450** sobre la plantilla base con logo, colores, textos y reglamento del cliente; diseños a medida aparte).
+   - Dejar explícito el alcance de la implementación inicial estándar (**USD 530**, valor final con facturación oficial de Nexo S.A.S., sobre la plantilla base con logo, colores, textos y reglamento del cliente; diseños a medida aparte).
 4. **Mobile-First & Accesibilidad (WCAG AA):**
    - Diseño responsivo concebido desde `375px` hacia arriba, contraste mínimo `4.5:1`, touch targets mínimos de `44px`, `:focus-visible` nítido y soporte para `prefers-reduced-motion`.
    - Prohibido usar emojis como íconos de interfaz (usar SVG inline minimalistas).

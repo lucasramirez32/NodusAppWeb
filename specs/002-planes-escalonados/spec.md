@@ -7,7 +7,7 @@
 ---
 
 ## 1. Propósito y Contexto
-Reestructurar la oferta mensual de **Nodus** (USD 50 / USD 85 / USD 130) para diferenciar con claridad cada plan más allá de la cantidad de socios activos. Se elimina la ambigüedad de ofrecer idénticas prestaciones en los tres planes y se incorpora una escalera real de **usuarios de gestión/médicos**, **automatización de comunicaciones (WhatsApp Business y Asistente 24/7)**, **nivel de soporte y acompañamiento operativo mensual (0 h / 2 h / 4 h)** y **retención de backups e infraestructura dedicada**.
+Reestructurar la oferta mensual de **Nodus** (USD 60 / USD 100 / USD 155, valores finales con facturación oficial de Nexo S.A.S.) para diferenciar con claridad cada plan más allá de la cantidad de socios activos. Se elimina la ambigüedad de ofrecer idénticas prestaciones en los tres planes y se incorpora una escalera real de **usuarios de gestión/médicos**, **automatización de comunicaciones (WhatsApp Business y Asistente 24/7)**, **nivel de soporte y acompañamiento operativo mensual (0 h / 2 h / 4 h)** y **retención de backups e infraestructura dedicada**.
 
 ---
 
@@ -23,7 +23,7 @@ Todos los planes (**Base**, **Crecimiento** y **Consolidado**) incluyen el núcl
 - Correo institucional automático y actualizaciones del sistema base.
 
 ### RF-02 · Matriz Diferenciada por Plan
-| Eje | Plan Base (USD 50/mes) | Plan Crecimiento (USD 85/mes) | Plan Consolidado (USD 130/mes) |
+| Eje | Plan Base (USD 60/mes) | Plan Crecimiento (USD 100/mes) | Plan Consolidado (USD 155/mes) |
 | :--- | :--- | :--- | :--- |
 | **Socios activos** | Hasta 100 socios *(para arrancar y ordenarse)* | Hasta 300 socios *(disponible también para ONGs chicas)* | Más de 300 socios *(alto volumen)* |
 | **Equipo y agendas** | 1 admin · 1 Director Médico | Hasta 2 admins · hasta 2 médicos | Admins y médicos ilimitados |
@@ -34,7 +34,8 @@ Todos los planes (**Base**, **Crecimiento** y **Consolidado**) incluyen el núcl
 ### RF-03 · Reglas de Alcance y Transparencia
 - Las horas de acompañamiento operativo (**2 h/mes** en Crecimiento y **4 h/mes** en Consolidado) son **no acumulables** mes a mes.
 - El acompañamiento operativo cubre exclusivamente consultas de uso, capacitación a nuevos integrantes, ajustes de textos/reglamento/FAQs y asistencia con planillas/reportes. **Nunca incluye desarrollo de funcionalidades ni rediseños a medida**, que se cotizan aparte.
-- El Setup inicial estándar (**USD 450**, opción 50/50) debe indicar *"Correo institucional (y atajos WhatsApp Business según plan)"* para ser consistente con el recorte del Plan Base.
+- El Setup inicial estándar (**USD 530**, opción 50/50) debe indicar *"Correo institucional (y atajos WhatsApp Business según plan)"* para ser consistente con el recorte del Plan Base.
+- Todos los precios publicados (**USD 530** de implementación y **USD 60 / USD 100 / USD 155** mensuales) deben informarse como valores finales con facturación oficial emitida por **Nexo S.A.S.**.
 - Cualquier referencia a atajos de WhatsApp Business o Asistente 24/7 en la landing (`#portales`, `#como-funciona`, `#diferenciales`, `#preguntas`) debe aclarar que se habilitan desde el **Plan Crecimiento**, y la API oficial de WhatsApp Business (Meta) en **Plan Consolidado** (costos de Meta a cargo de la ONG).
 - Prohibido prometer automatizaciones no oficiales por QR y prohibido usar emojis como íconos de interfaz.
 

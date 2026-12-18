@@ -48,14 +48,15 @@ Comercializar la plataforma de gestión integral para ONGs y Clubes Cannábicos 
 - **Software cannábico de referencia (España):** planes desde **59 €/mes** a **99 €/mes** + **150 €** de implantación (ej. B2Weed).
 - **Costo de reemplazo en Argentina (herramientas sueltas):** sumar gestión de padrón/socios + portal web + sistema médico de turnos/historia clínica (ej. DrApp) + correo institucional + asistente virtual ronda entre **USD 100 y USD 180/mes**, sin resolver REPROCANN ni el cupo legal de 40,0 g/mes.
 
-### Política de Moneda y Cobro
+### Política de Moneda, Cobro y Facturación
 - Todos los valores se expresan en **dólares estadounidenses (USD)** para cubrir costos de infraestructura en USD y evitar renegociaciones trimestrales por inflación.
+- **Valores finales con facturación oficial (Nexo S.A.S.):** los montos publicados son valores finales e incluyen la carga impositiva correspondiente para emitir factura oficial a las organizaciones que la requieran.
 - **Facilidad de pago local:** el cliente puede abonar en **pesos argentinos (ARS) al tipo de cambio del día** por transferencia bancaria, o directamente en USD.
 
 ### Tarifario Vigente
 
 #### A. Implementación Inicial Estándar / Setup (Pago Único)
-- **Valor:** **USD 450** *(modalidad sugerida para facilitar cierre: **50% al iniciar** la configuración y **50% al entregar** el portal productivo).*
+- **Valor:** **USD 530** *(valor final con factura oficial · modalidad sugerida para facilitar cierre: **50% al iniciar** la configuración y **50% al entregar** el portal productivo).*
 - **Incluye:**
   1. Despliegue de instancia dedicada aislada en la nube del proveedor.
   2. Personalización base sobre la plantilla estándar de Nodus (logo, colores, textos institucionales y reglamento provistos por la ONG).
@@ -69,7 +70,7 @@ Comercializar la plataforma de gestión integral para ONGs y Clubes Cannábicos 
 #### B. Abono Mensual (Suscripción Escalonada)
 Todos los planes incluyen los **3 portales completos** (Comisión, Médico y Socios), vinculación REPROCANN, historia clínica confidencial (Ley 25.326), cupo legal de 40,0 g/mes, trazabilidad de lotes, credencial digital/certificados PDF, correo institucional automático, alojamiento gestionado y actualizaciones del producto base.
 
-| Característica | **Plan Base** *(USD 50 / mes)* | **Plan Crecimiento** *(USD 85 / mes · Más elegido)* | **Plan Consolidado** *(USD 130 / mes)* |
+| Característica | **Plan Base** *(USD 60 / mes)* | **Plan Crecimiento** *(USD 100 / mes · Más elegido)* | **Plan Consolidado** *(USD 155 / mes)* |
 | :--- | :--- | :--- | :--- |
 | **Socios activos** | Hasta **100** socios *(para arrancar y ordenarse)* | Hasta **300** socios *(disponible también para ONGs chicas)* | **Más de 300** socios *(alto volumen)* |
 | **Equipo y agendas** | 1 admin · 1 Director Médico | Hasta 2 admins · hasta 2 profesionales médicos | Admins y profesionales médicos **ilimitados** |
@@ -85,7 +86,7 @@ Todos los planes incluyen los **3 portales completos** (Comisión, Médico y Soc
 - **Costo de infraestructura por ONG:** ~**USD 6 a USD 12 / mes** en DigitalOcean (contenedores aislados en Droplets compartidos para Base/Crecimiento; Droplet dedicado de ~USD 12/mes para Consolidado; backups diarios rotados por instancia con `BACKUP_RETENTION_DAYS=7|30|90` hacia DigitalOcean Spaces de USD 5/mes compartido).
 - **Política de comunicaciones y WhatsApp (cero riesgo de baneo):** el correo institucional automático no tiene riesgo ni costo extra. Desde **Plan Crecimiento** se habilitan atajos 1-clic hacia el WhatsApp Business de la ONG (costo USD 0 y cero riesgo de baneo). En **Plan Consolidado**, si la ONG cuenta con API oficial de WhatsApp Business (Meta Cloud API) o una plataforma externa propia, la integración queda preparada como opcional con cuenta y costos de mensajería a cargo del cliente.
 - **Costo de dominio propio:** a cargo de la ONG (registrado a su nombre).
-- **Margen bruto estimado:** superior al **80%–88%** en toda la escalera de planes (en Plan Consolidado USD 130/mes menos ~USD 12 de Droplet dedicado + fracción de Spaces sigue dejando un margen > 88% antes de horas operativas).
+- **Margen bruto estimado:** superior al **80%–88%** en toda la escalera de planes antes de impuestos y horas operativas (en Plan Consolidado USD 155/mes finales menos ~USD 12 de Droplet dedicado + fracción de Spaces).
 
 ---
 
