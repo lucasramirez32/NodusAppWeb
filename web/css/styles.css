@@ -1010,6 +1010,33 @@ img, svg {
   margin-top: 0.2rem;
 }
 
+/* Common Base Note */
+.plans-common-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.75rem;
+  border-radius: var(--radius-md);
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-mint);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--ink-body);
+}
+
+.plans-common-note svg {
+  width: 20px;
+  height: 20px;
+  color: var(--brand-primary);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.plans-common-note strong {
+  color: var(--ink-primary);
+}
+
 /* Pricing Plans */
 .pricing-grid {
   display: grid;

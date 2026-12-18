@@ -22,7 +22,7 @@ Centraliza en un único sistema web **100% adaptado a celular** toda la operaci�
 - **Agenda e Historia Clínica Médica:** portal exclusivo para el Director Médico con horarios dinámicos, seguimiento de vinculaciones y fichas clínicas protegidas por control estricto de roles.
 - **Padrón y Control de Cupo Legal (40,0 g/mes):** administración de socios y trazabilidad por lote/genética, habilitando la visualización del dispensario únicamente a socios con membresía y REPROCANN aprobados. Importación y exportación directa a Excel.
 - **Credencial digital y certificados en PDF:** descargables en segundos desde el teléfono del socio.
-- **Comunicaciones ordenadas y seguras:** envío automático de notificaciones por correo electrónico institucional (turnos, avisos de estado y recupero de clave), atajos con mensajes prearmados en 1 clic hacia el WhatsApp Business de la ONG (sin riesgo de bloqueos de línea), más un asistente virtual personalizable en el portal para responder dudas frecuentes. *(Preparado para integrar opcionalmente API oficial de WhatsApp Business u otra plataforma que la ONG ya utilice).*
+- **Comunicaciones ordenadas y seguras:** envío automático de notificaciones por correo electrónico institucional (turnos, avisos de estado y recupero de clave). Desde **Plan Crecimiento**, suma atajos con mensajes prearmados en 1 clic hacia el WhatsApp Business de la ONG (sin riesgo de bloqueos de línea) y un asistente virtual 24/7 personalizado con las reglas y FAQs de la institución. *(En Plan Consolidado, preparado para integrar opcionalmente API oficial de WhatsApp Business de Meta a cargo de la ONG).*
 - **Identidad propia (Marca Blanca):** la plataforma funciona bajo su propio dominio web, con el logo, colores y reglamento de `[NOMBRE_ONG]`.
 
 ---
@@ -36,7 +36,7 @@ Centraliza en un único sistema web **100% adaptado a celular** toda la operaci�
 - Despliegue de servidor e instancia dedicada aislada (aplicación y base de datos exclusivas de `[NOMBRE_ONG]`).
 - Personalización base sobre la plantilla estándar de Nodus (logo, paleta de colores, textos institucionales y reglamento provistos por la ONG).
 - Conexión del dominio propio `[DOMINIO]` con certificado de seguridad SSL (HTTPS).
-- Configuración de correo institucional verificado y atajos rápidos hacia el WhatsApp Business de la ONG *(integración opcional con API oficial de WhatsApp Business a evaluar por separado)*.
+- Configuración de correo institucional verificado *(y atajos rápidos hacia el WhatsApp Business de la ONG según el plan contratado; integración opcional con API oficial de WhatsApp Business disponible desde Plan Consolidado)*.
 - Importación inicial del padrón actual de socios desde planilla Excel.
 - **1 capacitación online en vivo (1 hora)** para el equipo administrativo y el Director Médico.
 
@@ -44,15 +44,16 @@ Centraliza en un único sistema web **100% adaptado a celular** toda la operaci�
 
 ---
 
-### Abono Mensual (Según Cantidad de Socios Activos)
-Incluye alojamiento en la nube, copias de seguridad diarias, monitoreo, soporte técnico estándar y actualizaciones de mejora de la plataforma base.
+### Abono Mensual (Según Escala y Nivel de Acompañamiento)
+Todos los planes incluyen los **3 portales completos** (Comisión, Médico y Socios), vinculación REPROCANN, historia clínica confidencial (Ley 25.326), cupo de 40,0 g/mes, trazabilidad de lotes, credencial digital/certificados PDF, correo institucional automático y actualizaciones del sistema base.
 
-| Plan | Socios Activos | Abono Mensual |
-| :--- | :--- | :--- |
-| **Plan Base** | Hasta 100 socios activos | **USD 50 / mes** |
-| **Plan Crecimiento** | De 101 a 300 socios activos | **USD 85 / mes** |
-| **Plan Consolidado** | Más de 300 socios activos | **USD 130 / mes** |
+| Plan | Alcance y Equipo | Comunicación, Soporte e Infraestructura | Abono Mensual |
+| :--- | :--- | :--- | :--- |
+| **Plan Base** | Hasta **100** socios activos · 1 admin · 1 Director Médico | Correo automático (sin atajos WA ni Asistente 24/7) · Soporte ante fallas por **correo** (24–48 h hábiles) · Backups diarios (**7 días**) | **USD 50 / mes** |
+| **Plan Crecimiento** *(Más elegido)* | Hasta **300** socios activos *(o ONGs chicas)* · Hasta 2 admins · hasta 2 médicos | + Atajos 1-clic WhatsApp Business + Asistente 24/7 personalizado · Soporte prioritario **WhatsApp** + **hasta 2 h/mes** acompañamiento operativo · Backups diarios (**30 días**) | **USD 85 / mes** |
+| **Plan Consolidado** | Más de **300** socios activos · Admins y médicos **ilimitados** | + Listo para **API oficial WhatsApp Business (Meta)** *(costos Meta a cargo de la ONG)* · Canal directo **WhatsApp** + **hasta 4 h/mes** acompañamiento, reportes e importaciones · **Servidor dedicado** y backups diarios (**90 días**) | **USD 130 / mes** |
 
+> **Alcance del acompañamiento operativo (2 h / 4 h mensuales):** no acumulable mes a mes; cubre consultas de uso, capacitaciones a nuevos integrantes, ajustes de textos/reglamento/FAQs y asistencia con planillas/reportes. Desarrollos o rediseños a medida se cotizan aparte.
 > **Moneda y medios de pago:** Los valores se expresan en dólares estadounidenses (USD) y pueden abonarse en **pesos argentinos (ARS) al tipo de cambio del día** por transferencia bancaria, o directamente en USD.
 
 ---
@@ -74,15 +75,15 @@ Hola *[NOMBRE_CONTACTO]*, te paso en limpio los valores que charlamos para imple
 Incluye:
 • Puesta en marcha de su entorno aislado (servidor y base de datos propios)
 • Personalización base sobre plantilla Nodus (su logo, colores, reglamento) y dominio + SSL
-• Correo institucional automático + atajos en 1 clic a su WhatsApp Business (sin riesgo de bloqueos; integrable con API oficial si ya tienen)
+• Correo institucional automático en todos los planes *(atajos 1-clic a WhatsApp Business + Asistente 24/7 desde Plan Crecimiento; sin riesgo de bloqueos)*
 • Importación de su padrón actual desde Excel
 • Capacitación en vivo (1 h) para administración y el médico
 _(Diseños a medida desde cero o cambios de estructura se cotizan aparte)_
 
-📅 *Abono mensual* (hosting, backups diarios, soporte y mejoras del sistema):
-• Hasta 100 socios activos: *USD 50 / mes*
-• De 101 a 300 socios activos: *USD 85 / mes*
-• Más de 300 socios activos: *USD 130 / mes*
+📅 *Abono mensual* (3 portales, REPROCANN, historia clínica, cupo 40 g, backups diarios y mejoras):
+• *Plan Base (USD 50/mes):* hasta 100 socios · 1 admin y 1 médico · backups 7 días · soporte por correo (sin atajos WA ni Asistente 24/7)
+• *Plan Crecimiento (USD 85/mes · Más elegido):* hasta 300 socios · hasta 2 admins y 2 médicos · atajos WA + Asistente 24/7 · soporte WhatsApp + *2 h/mes* acompañamiento operativo · backups 30 días
+• *Plan Consolidado (USD 130/mes):* +300 socios · admins y médicos ilimitados · listo para API oficial WA · *4 h/mes* acompañamiento y reportes · *servidor dedicado* y backups 90 días
 
 💡 *Pago en pesos:* se cotiza en USD para mantener estabilidad, pero lo pueden transferir tranquilamente en *pesos al tipo de cambio del día*.
 
@@ -109,11 +110,11 @@ Todos los datos cargados en la instancia (padrón de socios, documentación, reg
 **4. Honorarios, Moneda y Mora**  
 EL CLIENTE abonará:  
 a) Un cargo único de implementación inicial estándar de **USD 450** (50% al inicio y 50% al momento de la puesta en producción), que cubre la parametrización sobre la plantilla estándar de Nodus con el material provisto por EL CLIENTE (logo, paleta, textos y reglamento); diseños gráficos desde cero o desarrollos de estructura a medida se cotizan por separado.  
-b) Un abono mensual según la cantidad de socios activos registrados al inicio de cada período: **USD 50** (hasta 100 socios), **USD 85** (101 a 300 socios) o **USD 130** (más de 300 socios).  
+b) Un abono mensual según el plan elegido (socios activos, cantidad de operadores y nivel de acompañamiento): **Plan Base USD 50/mes** (hasta 100 socios, 1 admin, 1 médico, soporte por correo, backups con retención de 7 días), **Plan Crecimiento USD 85/mes** (hasta 300 socios, hasta 2 admins, hasta 2 médicos, atajos WhatsApp Business, Asistente 24/7, soporte prioritario por WhatsApp, hasta 2 h/mes de acompañamiento operativo y backups con retención de 30 días) o **Plan Consolidado USD 130/mes** (más de 300 socios, admins y médicos ilimitados, listo para integración opcional con API oficial de WhatsApp Business con costos de mensajería a cargo de EL CLIENTE, canal directo por WhatsApp, hasta 4 h/mes de acompañamiento operativo, servidor dedicado y backups con retención de 90 días). El cliente con menos socios podrá optar voluntariamente por un plan superior para acceder a sus límites, automatizaciones o acompañamiento.  
 Los pagos podrán realizarse en USD o en pesos argentinos (ARS) al tipo de cambio vendedor vigente al día de pago mediante transferencia bancaria dentro de los primeros 10 días corridos de cada mes. Transcurrido un **plazo de gracia de 15 días corridos** desde el vencimiento sin registrarse el pago, EL PROVEEDOR podrá pausar temporalmente el acceso a la plataforma **sin eliminar la base de datos**, reactivando el servicio una vez regularizado el saldo.
 
-**5. Soporte, Actualizaciones y Mejoras**  
-El abono mensual incluye alojamiento, copias de seguridad diarias, soporte técnico estándar y las actualizaciones evolutivas del producto base. Las funcionalidades nuevas sugeridas por EL CLIENTE que resulten útiles para el producto general podrán incorporarse a criterio de EL PROVEEDOR; los desarrollos exclusivos a medida para EL CLIENTE se presupuestarán por separado previo acuerdo de partes.
+**5. Soporte, Acompañamiento Operativo, Actualizaciones y Mejoras**  
+El abono mensual incluye alojamiento, copias de seguridad diarias (según retención del plan), soporte técnico conforme al canal del plan y las actualizaciones evolutivas del producto base. Las horas de acompañamiento operativo incluidas en **Plan Crecimiento (hasta 2 h/mes)** y **Plan Consolidado (hasta 4 h/mes)** no son acumulables entre períodos y comprenden exclusivamente consultas de uso, capacitaciones al equipo, ajustes de textos/reglamento/FAQs y asistencia operativa con planillas o reportes. Las funcionalidades nuevas sugeridas por EL CLIENTE que resulten útiles para el producto general podrán incorporarse a criterio de EL PROVEEDOR; los desarrollos o rediseños exclusivos a medida para EL CLIENTE no están incluidos en el acompañamiento operativo y se presupuestarán por separado previo acuerdo de partes.
 
 **6. Vigencia y Rescisión**  
 El servicio no posee plazo mínimo de permanencia. Cualquiera de las partes podrá solicitar la baja comunicándolo de forma fehaciente con al menos **30 días corridos** de anticipación al cierre del período mensual en curso, sin penalidades.

@@ -61,25 +61,31 @@ Comercializar la plataforma de gestión integral para ONGs y Clubes Cannábicos 
   2. Personalización base sobre la plantilla estándar de Nodus (logo, colores, textos institucionales y reglamento provistos por la ONG).
   3. Conexión de dominio propio + certificado SSL automático.
   4. Configuración de cuenta de correo institucional saliente.
-  5. Configuración de plantillas y atajos en 1 clic hacia el WhatsApp Business de la ONG (sin automatizaciones no oficiales por QR para evitar bloqueos de línea).
+  5. Configuración de plantillas y correo institucional saliente *(y atajos en 1 clic hacia el WhatsApp Business de la ONG en planes Crecimiento y Consolidado, sin automatizaciones no oficiales por QR para evitar bloqueos de línea)*.
   6. Importación inicial del padrón actual de socios desde Excel.
   7. Capacitación operativa en vivo de **1 hora** para la comisión directiva / administración y el Director Médico.
 - **Alcance:** Diseños a medida (identidad visual desde cero, ilustraciones propias o cambios de estructura/secciones) se cotizan aparte.
 
-#### B. Abono Mensual (Suscripción por Tramos de Socios Activos)
-Incluye alojamiento (hosting), copias de seguridad (backups diarios), monitoreo, mantenimiento correctivo, soporte operativo estándar y actualizaciones del producto base.
+#### B. Abono Mensual (Suscripción Escalonada)
+Todos los planes incluyen los **3 portales completos** (Comisión, Médico y Socios), vinculación REPROCANN, historia clínica confidencial (Ley 25.326), cupo legal de 40,0 g/mes, trazabilidad de lotes, credencial digital/certificados PDF, correo institucional automático, alojamiento gestionado y actualizaciones del producto base.
 
-| Plan | Alcance | Abono Mensual |
-| :--- | :--- | :--- |
-| **Plan Base** | Hasta **100** socios activos | **USD 50 / mes** |
-| **Plan Crecimiento** | De **101 a 300** socios activos | **USD 85 / mes** |
-| **Plan Consolidado** | Más de **300** socios activos | **USD 130 / mes** |
+| Característica | **Plan Base** *(USD 50 / mes)* | **Plan Crecimiento** *(USD 85 / mes · Más elegido)* | **Plan Consolidado** *(USD 130 / mes)* |
+| :--- | :--- | :--- | :--- |
+| **Socios activos** | Hasta **100** socios *(para arrancar y ordenarse)* | Hasta **300** socios *(disponible también para ONGs chicas)* | **Más de 300** socios *(alto volumen)* |
+| **Equipo y agendas** | 1 admin · 1 Director Médico | Hasta 2 admins · hasta 2 profesionales médicos | Admins y profesionales médicos **ilimitados** |
+| **Comunicación y asistente** | Correo institucional automático *(sin atajos WA ni Asistente 24/7)* | + Atajos 1-clic a WhatsApp Business + Asistente virtual 24/7 personalizado con reglas/FAQs de la ONG | + Preparado para integración opcional con **API oficial de WhatsApp Business (Meta)** |
+| **Soporte y acompañamiento** | Soporte técnico ante fallas por **correo electrónico** (24–48 h hábiles), sin horas mensuales | Soporte prioritario por **WhatsApp** (en el día hábil) + **hasta 2 h/mes** de acompañamiento operativo *(no acumulables)* | Canal directo prioritario por **WhatsApp** + **hasta 4 h/mes** de acompañamiento, reportes e importaciones masivas *(no acumulables)* |
+| **Infraestructura y backups** | Instancia aislada · backups diarios (**retención 7 días**) | Recursos ampliados · backups diarios (**retención 30 días**) | Servidor dedicado exclusivo · backups diarios (**retención 90 días**) |
+
+**Reglas de alcance comercial y operativo:**
+- **Acompañamiento operativo (2 h / 4 h mensuales):** son **no acumulables** mes a mes y cubren únicamente consultas de uso, capacitación a nuevos integrantes, ajustes de textos/reglamento/FAQs y soporte con planillas o reportes. **No incluyen desarrollo de nuevas funcionalidades ni rediseños a medida**, los cuales siguen presupuestándose aparte por hora.
+- **Contratación anticipada de planes superiores:** una ONG con menos de 100 socios puede contratar directamente **Plan Crecimiento** o **Plan Consolidado** si requiere más usuarios de administración/médicos, atajos a WhatsApp Business, Asistente 24/7, soporte por WhatsApp o acompañamiento mensual.
 
 ### Economía Unitaria Estimada
-- **Costo de infraestructura por ONG:** ~**USD 6 a USD 12 / mes** en DigitalOcean (alojando múltiples stacks aislados en Droplets dimensionados por carga).
-- **Política de comunicaciones y WhatsApp (cero riesgo de baneo):** el sistema incluye correo institucional automático + atajos 1-clic hacia el WhatsApp Business de la ONG (costo USD 0 y sin riesgo de bloqueos por automatización no oficial). Si una ONG ya opera con API oficial de WhatsApp Business (Meta Cloud API) o una plataforma externa propia, la integración se cotiza como adicional opcional con cuenta y costos de mensajería a cargo del cliente.
+- **Costo de infraestructura por ONG:** ~**USD 6 a USD 12 / mes** en DigitalOcean (contenedores aislados en Droplets compartidos para Base/Crecimiento; Droplet dedicado de ~USD 12/mes para Consolidado; backups diarios rotados por instancia con `BACKUP_RETENTION_DAYS=7|30|90` hacia DigitalOcean Spaces de USD 5/mes compartido).
+- **Política de comunicaciones y WhatsApp (cero riesgo de baneo):** el correo institucional automático no tiene riesgo ni costo extra. Desde **Plan Crecimiento** se habilitan atajos 1-clic hacia el WhatsApp Business de la ONG (costo USD 0 y cero riesgo de baneo). En **Plan Consolidado**, si la ONG cuenta con API oficial de WhatsApp Business (Meta Cloud API) o una plataforma externa propia, la integración queda preparada como opcional con cuenta y costos de mensajería a cargo del cliente.
 - **Costo de dominio propio:** a cargo de la ONG (registrado a su nombre).
-- **Margen bruto estimado:** superior al **75%–85%** ya desde el Plan Base, creciendo en los tramos superiores.
+- **Margen bruto estimado:** superior al **80%–88%** en toda la escalera de planes (en Plan Consolidado USD 130/mes menos ~USD 12 de Droplet dedicado + fracción de Spaces sigue dejando un margen > 88% antes de horas operativas).
 
 ---
 
