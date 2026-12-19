@@ -2,7 +2,7 @@
 
 **Estado:** Aprobado (Bloque 1 — Estrategia Comercial)  
 **Fecha:** 16 de diciembre de 2026  
-**Marca comercial:** **Nodus** *(operado y facturado por **Nexo S.A.S.** — marca independiente de FOYKE)*
+**Marca comercial:** **Nodus** *(operado y facturado por **Nexo Andino S.A.S.** — marca independiente de FOYKE)*
 
 ---
 
@@ -35,7 +35,7 @@ Comercializar la plataforma de gestión integral para ONGs y Clubes Cannábicos 
 
 ## 3. Identidad y Separación de Marca
 
-- **Marca independiente (**Nodus**, operada por **Nexo S.A.S.**):** Se presenta ante terceros como una solución tecnológica propia e independiente de FOYKE, evitando desconfianza o roces entre asociaciones civiles que comparten el ecosistema.
+- **Marca independiente (**Nodus**, operada por **Nexo Andino S.A.S.**):** Se presenta ante terceros como una solución tecnológica propia e independiente de FOYKE, evitando desconfianza o roces entre asociaciones civiles que comparten el ecosistema.
 - **Marca blanca por ONG:** Cada institución accede mediante su propio dominio (ej. `portal.tuong.org.ar`), con su logotipo, paleta de colores, textos institucionales y reglamento interno.
 - **Asistente virtual genérico:** La mascota **Trico** y toda su línea gráfica son de uso exclusivo de FOYKE. Para las ONGs clientes se provee un asistente virtual con estética de **robot genérico** (o el avatar institucional que aporte la propia ONG).
 
@@ -50,7 +50,7 @@ Comercializar la plataforma de gestión integral para ONGs y Clubes Cannábicos 
 
 ### Política de Moneda, Cobro y Facturación
 - Todos los valores se expresan en **dólares estadounidenses (USD)** para cubrir costos de infraestructura en USD y evitar renegociaciones trimestrales por inflación.
-- **Valores finales con facturación oficial (Nexo S.A.S.):** los montos publicados son valores finales e incluyen la carga impositiva correspondiente para emitir factura oficial a las organizaciones que la requieran.
+- **Valores finales con facturación oficial (Nexo Andino S.A.S.):** los montos publicados son valores finales e incluyen la carga impositiva correspondiente para emitir factura oficial a las organizaciones que la requieran.
 - **Facilidad de pago local:** el cliente puede abonar en **pesos argentinos (ARS) al tipo de cambio del día** por transferencia bancaria, o directamente en USD.
 
 ### Tarifario Vigente
@@ -92,7 +92,7 @@ Todos los planes incluyen los **3 portales completos** (Comisión, Médico y Soc
 
 ## 5. Reglas de Producto, Propiedad Intelectual, Datos y Mejoras
 
-1. **Propiedad Intelectual:** El software, su arquitectura, código fuente y evolución base son 100% propiedad de **Nexo S.A.S.**. Se otorga una licencia de uso SaaS no exclusiva, intransferible y limitada a la vigencia del abono.
+1. **Propiedad Intelectual:** El software, su arquitectura, código fuente y evolución base son 100% propiedad de **Nexo Andino S.A.S.**. Se otorga una licencia de uso SaaS no exclusiva, intransferible y limitada a la vigencia del abono.
 2. **Propiedad y Portabilidad de Datos:** El padrón de socios, registros e historias clínicas pertenecen exclusivamente a cada ONG. El cliente puede exportar su padrón a Excel en cualquier momento desde el panel administrativo y, ante una eventual baja, recibe una copia íntegra de sus datos.
 3. **Evolución y Mejoras:**
    - **Mejoras de interés general:** si una ONG solicita una funcionalidad valiosa para todo el ecosistema, se evalúa e incorpora al producto base sin costo de desarrollo adicional (o con prioridad planificada), pasando a formar parte de la plataforma para todos los clientes.
@@ -102,6 +102,6 @@ Todos los planes incluyen los **3 portales completos** (Comisión, Médico y Soc
 ---
 
 ## 6. Próximos Pasos
-1. Marca definida como **Nodus** (operada por **Nexo S.A.S.**), dominio oficial registrado en **`nodusapp.com.ar`** y repositorio comercial independiente en **`NodusAppWeb`**.
+1. Marca definida como **Nodus** (operada por **Nexo Andino S.A.S.**), dominio oficial registrado en **`nodusapp.com.ar`** y repositorio comercial independiente en **`NodusAppWeb`**.
 2. Desplegar `web/` en `https://nodusapp.com.ar` con certificado SSL Let's Encrypt.
 3. **Bloque 2 — Diseño Técnico White-Label:** auditar referencias hardcodeadas en el producto base, parametrizar branding por variables de configuración/entorno y preparar el template de despliegue aislado por ONG en DigitalOcean.

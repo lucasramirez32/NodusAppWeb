@@ -1,6 +1,6 @@
 # Nodus · Sitio Web Comercial (`nodusapp.com.ar`)
 
-Landing comercial oficial y documentación de negocio de **Nodus**, plataforma SaaS de gestión integral para ONGs y Clubes Cannábicos en Argentina (**Ley 27.350 · REPROCANN** & **Ley 25.326**), operada por **Nexo S.A.S.**
+Landing comercial oficial y documentación de negocio de **Nodus**, plataforma SaaS de gestión integral para ONGs y Clubes Cannábicos en Argentina (**Ley 27.350 · REPROCANN** & **Ley 25.326**), operada por **Nexo Andino S.A.S.**
 
 ---
 

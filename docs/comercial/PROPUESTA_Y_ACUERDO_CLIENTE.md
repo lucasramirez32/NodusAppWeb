@@ -7,7 +7,7 @@
 ## 1. Propuesta Comercial (Formato 1 Página · Listo para PDF)
 
 # Nodus
-**Plataforma Integral de Gestión para ONGs y Clubes Cannábicos (Ley 27.350 · REPROCANN) · Operado por Nexo S.A.S.**
+**Plataforma Integral de Gestión para ONGs y Clubes Cannábicos (Ley 27.350 · REPROCANN) · Operado por Nexo Andino S.A.S.**
 
 **Preparado para:** `[NOMBRE_ONG]`  
 **Fecha:** `[FECHA]`  
@@ -28,7 +28,7 @@ Centraliza en un único sistema web **100% adaptado a celular** toda la operaci�
 ---
 
 ### Implementación Inicial Estándar (Pago Único) — **USD 530**
-*(Valor final con facturación oficial de Nexo S.A.S. · Modalidad de pago: **50% al iniciar** la configuración y **50% al entregar** el sistema operativo en producción).*
+*(Valor final con facturación oficial de Nexo Andino S.A.S. · Modalidad de pago: **50% al iniciar** la configuración y **50% al entregar** el sistema operativo en producción).*
 
 **Plazo estimado de puesta en marcha:** 5 a 10 días hábiles desde la recepción de logo, colores, acceso al dominio y padrón en Excel.
 
@@ -54,7 +54,7 @@ Todos los planes incluyen los **3 portales completos** (Comisión, Médico y Soc
 | **Plan Consolidado** | Más de **300** socios activos · Admins y médicos **ilimitados** | + Listo para **API oficial WhatsApp Business (Meta)** *(costos Meta a cargo de la ONG)* · Canal directo **WhatsApp** + **hasta 4 h/mes** acompañamiento, reportes e importaciones · **Servidor dedicado** y backups diarios (**90 días**) | **USD 155 / mes** |
 
 > **Alcance del acompañamiento operativo (2 h / 4 h mensuales):** no acumulable mes a mes; cubre consultas de uso, capacitaciones a nuevos integrantes, ajustes de textos/reglamento/FAQs y asistencia con planillas/reportes. Desarrollos o rediseños a medida se cotizan aparte.
-> **Facturación, moneda y medios de pago:** Todos los montos son **valores finales con emisión de factura oficial (Nexo S.A.S.)**. Se expresan en dólares estadounidenses (USD) y pueden abonarse en **pesos argentinos (ARS) al tipo de cambio del día** por transferencia bancaria, o directamente en USD.
+> **Facturación, moneda y medios de pago:** Todos los montos son **valores finales con emisión de factura oficial (Nexo Andino S.A.S.)**. Se expresan en dólares estadounidenses (USD) y pueden abonarse en **pesos argentinos (ARS) al tipo de cambio del día** por transferencia bancaria, o directamente en USD.
 
 ---
 
@@ -85,7 +85,7 @@ _(Diseños a medida desde cero o cambios de estructura se cotizan aparte)_
 • *Plan Crecimiento (USD 100/mes · Más elegido):* hasta 300 socios · hasta 2 admins y 2 médicos · atajos WA + Asistente 24/7 · soporte WhatsApp + *2 h/mes* acompañamiento operativo · backups 30 días
 • *Plan Consolidado (USD 155/mes):* +300 socios · admins y médicos ilimitados · listo para API oficial WA · *4 h/mes* acompañamiento y reportes · *servidor dedicado* y backups 90 días
 
-🧾 *Valores finales con factura oficial (Nexo S.A.S.).*
+🧾 *Valores finales con factura oficial (Nexo Andino S.A.S.).*
 💡 *Pago en pesos:* se cotiza en USD para mantener estabilidad, pero lo pueden transferir tranquilamente en *pesos al tipo de cambio del día*.
 
 Sin permanencia mínima y el padrón es 100% de ustedes (lo pueden exportar a Excel cuando quieran). Si les cierra, te paso el PDF formal para la comisión y coordinamos el arranque.
@@ -97,7 +97,7 @@ Sin permanencia mínima y el padrón es 100% de ustedes (lo pueden exportar a Ex
 
 **ACUERDO DE PRESTACIÓN DE SERVICIO DE SOFTWARE (SaaS) — Nodus**
 
-En `[CIUDAD/PROVINCIA]`, a los `[DÍA]` días del mes de `[MES]` de `[AÑO]`, entre **Nexo S.A.S.** (`CUIT [CUIT_NEXO]`), en adelante **"EL PROVEEDOR"**, y **`[NOMBRE_ONG]`** (`[CUIT / Matrícula / Personería]`), representada en este acto por `[NOMBRE_REPRESENTANTE_ONG]`, DNI `[DNI_REPRESENTANTE]`, en adelante **"EL CLIENTE"**, acuerdan celebrar el presente Acuerdo sujeto a las siguientes cláusulas:
+En `[CIUDAD/PROVINCIA]`, a los `[DÍA]` días del mes de `[MES]` de `[AÑO]`, entre **Nexo Andino S.A.S.** (`CUIT [CUIT_NEXO]`), en adelante **"EL PROVEEDOR"**, y **`[NOMBRE_ONG]`** (`[CUIT / Matrícula / Personería]`), representada en este acto por `[NOMBRE_REPRESENTANTE_ONG]`, DNI `[DNI_REPRESENTANTE]`, en adelante **"EL CLIENTE"**, acuerdan celebrar el presente Acuerdo sujeto a las siguientes cláusulas:
 
 **1. Objeto y Modalidad del Servicio**  
 EL PROVEEDOR otorga a EL CLIENTE una licencia de uso no exclusiva, intransferible y limitada a la vigencia del presente acuerdo sobre la plataforma web Nodus, provista bajo modalidad Software como Servicio (SaaS) en una instancia técnica aislada alojada en infraestructura administrada por EL PROVEEDOR, personalizada con la identidad visual y dominio `[DOMINIO]` de EL CLIENTE.
@@ -112,7 +112,7 @@ Todos los datos cargados en la instancia (padrón de socios, documentación, reg
 EL CLIENTE abonará:  
 a) Un cargo único de implementación inicial estándar de **USD 530** (50% al inicio y 50% al momento de la puesta en producción), que cubre la parametrización sobre la plantilla estándar de Nodus con el material provisto por EL CLIENTE (logo, paleta, textos y reglamento); diseños gráficos desde cero o desarrollos de estructura a medida se cotizan por separado.  
 b) Un abono mensual según el plan elegido (socios activos, cantidad de operadores y nivel de acompañamiento): **Plan Base USD 60/mes** (hasta 100 socios, 1 admin, 1 médico, soporte por correo, backups con retención de 7 días), **Plan Crecimiento USD 100/mes** (hasta 300 socios, hasta 2 admins, hasta 2 médicos, atajos WhatsApp Business, Asistente 24/7, soporte prioritario por WhatsApp, hasta 2 h/mes de acompañamiento operativo y backups con retención de 30 días) o **Plan Consolidado USD 155/mes** (más de 300 socios, admins y médicos ilimitados, listo para integración opcional con API oficial de WhatsApp Business con costos de mensajería a cargo de EL CLIENTE, canal directo por WhatsApp, hasta 4 h/mes de acompañamiento operativo, servidor dedicado y backups con retención de 90 días). El cliente con menos socios podrá optar voluntariamente por un plan superior para acceder a sus límites, automatizaciones o acompañamiento.  
-Todos los montos indicados son **valores finales** e incluyen la emisión de la correspondiente **factura oficial por parte de EL PROVEEDOR (Nexo S.A.S.)**. Los pagos podrán realizarse en USD o en pesos argentinos (ARS) al tipo de cambio vendedor vigente al día de pago mediante transferencia bancaria dentro de los primeros 10 días corridos de cada mes. Transcurrido un **plazo de gracia de 15 días corridos** desde el vencimiento sin registrarse el pago, EL PROVEEDOR podrá pausar temporalmente el acceso a la plataforma **sin eliminar la base de datos**, reactivando el servicio una vez regularizado el saldo.
+Todos los montos indicados son **valores finales** e incluyen la emisión de la correspondiente **factura oficial por parte de EL PROVEEDOR (Nexo Andino S.A.S.)**. Los pagos podrán realizarse en USD o en pesos argentinos (ARS) al tipo de cambio vendedor vigente al día de pago mediante transferencia bancaria dentro de los primeros 10 días corridos de cada mes. Transcurrido un **plazo de gracia de 15 días corridos** desde el vencimiento sin registrarse el pago, EL PROVEEDOR podrá pausar temporalmente el acceso a la plataforma **sin eliminar la base de datos**, reactivando el servicio una vez regularizado el saldo.
 
 **5. Soporte, Acompañamiento Operativo, Actualizaciones y Mejoras**  
 El abono mensual incluye alojamiento, copias de seguridad diarias (según retención del plan), soporte técnico conforme al canal del plan y las actualizaciones evolutivas del producto base. Las horas de acompañamiento operativo incluidas en **Plan Crecimiento (hasta 2 h/mes)** y **Plan Consolidado (hasta 4 h/mes)** no son acumulables entre períodos y comprenden exclusivamente consultas de uso, capacitaciones al equipo, ajustes de textos/reglamento/FAQs y asistencia operativa con planillas o reportes. Las funcionalidades nuevas sugeridas por EL CLIENTE que resulten útiles para el producto general podrán incorporarse a criterio de EL PROVEEDOR; los desarrollos o rediseños exclusivos a medida para EL CLIENTE no están incluidos en el acompañamiento operativo y se presupuestarán por separado previo acuerdo de partes.

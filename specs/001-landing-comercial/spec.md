@@ -7,7 +7,7 @@
 ---
 
 ## 1. Propósito y Contexto
-**Nodus** (operado por **Nexo S.A.S.**) es una plataforma SaaS dedicada para la gestión integral de ONGs y Clubes Cannábicos en Argentina bajo la Ley 27.350 (REPROCANN) y Ley 25.326 (protección de datos de salud). Esta especificación define el sitio web comercial oficial en `https://nodusapp.com.ar`, diseñado con estética clara, amable y clínica para comisiones directivas y directores médicos.
+**Nodus** (operado por **Nexo Andino S.A.S.**) es una plataforma SaaS dedicada para la gestión integral de ONGs y Clubes Cannábicos en Argentina bajo la Ley 27.350 (REPROCANN) y Ley 25.326 (protección de datos de salud). Esta especificación define el sitio web comercial oficial en `https://nodusapp.com.ar`, diseñado con estética clara, amable y clínica para comisiones directivas y directores médicos.
 
 ---
 
@@ -25,7 +25,7 @@ La página principal (`web/index.html`) debe presentar en orden:
    - Abonos mensuales por socios activos: **Plan Base (hasta 100): USD 50/mes**, **Plan Crecimiento (101–300): USD 85/mes**, **Plan Consolidado (+300): USD 130/mes**.
    - Conversión automática a **ARS** al tipo de cambio oficial vendedor del día con leyenda discreta en gris (sin botones de selector de dólar).
 7. **Preguntas frecuentes (`#preguntas`):** acordeón accesible con 6 ítems clave.
-8. **Banda final de contacto (`#contacto`) y Footer:** WhatsApp directo `+54 9 261 389-0532`, correo `lucasramirez32@gmail.com` y pie institucional `© 2026 Nodus · Operado por Nexo S.A.S.`.
+8. **Banda final de contacto (`#contacto`) y Footer:** WhatsApp directo `+54 9 261 389-0532`, correo `lucasramirez32@gmail.com` y pie institucional `© 2026 Nodus · Operado por Nexo Andino S.A.S.`.
 
 ### RF-02 · Política de Comunicaciones Seguras
 - Prometer únicamente correo institucional automático + atajos 1-clic a WhatsApp Business + integración opcional con API oficial de WhatsApp Business o plataforma externa del cliente.

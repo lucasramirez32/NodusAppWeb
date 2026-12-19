@@ -4,7 +4,7 @@
 
 const NODUS_CONFIG = {
   brandName: 'Nodus',
-  companyName: 'Nexo S.A.S.',
+  companyName: 'Nexo Andino S.A.S.',
   whatsappNumber: '5492613890532',
   email: 'lucasramirez32@gmail.com',
   fallbackUsdRate: 1350,
